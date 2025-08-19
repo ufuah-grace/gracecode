@@ -1,0 +1,324 @@
+/* Global reset and base styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: 'Helvetica Neue', sans-serif;
+    color: #333;
+    background-color: #fdfdfd;
+    line-height: 1.6;
+  }
+  
+  /* Header */
+  header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 60px;
+    background-color: white;
+    border-bottom: 1px solid #eee;
+  }
+  
+  .logo {
+    font-weight: bold;
+    letter-spacing: 2px;
+  }
+  
+  nav ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+  }
+  
+  nav li {
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    color: #666;
+    cursor: pointer;
+  }
+  
+  .project-title{
+    color: #bdbdbd;
+    display: flex;
+    justify-content: flex-start;
+    font-size: large;
+    
+  }
+
+  .titles{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .button{
+    
+    width: 120px;
+    height: 150px;
+    margin-top: -50px;
+    margin-left:826px;
+  }
+
+  .bout{
+    
+    width: 400px;
+    height: 120px;
+    margin-left:  800px;
+    margin-top:1%;
+  }
+  .about{
+    width: 100%;
+    height: 500px;
+    
+  }
+
+  .pic1{
+   
+    width: 270px;
+    height: 345px;
+    margin-left: 450px;
+    margin-top: -4%;
+  }
+
+  .pic2{
+    
+    width:270px ;
+    height:265px ;
+    margin-left:120px ;
+    margin-top: -30%;
+  }
+  
+  .pic3{
+    
+    width: 270px;
+    height: 140px;
+    margin-left: 120px;
+    margin-top: 3%;
+  }
+
+  #img1{
+    width: 270px;
+    height: 345px;
+  }
+
+  #img2{
+    width:270px ;
+    height:265px ;
+  }
+
+  #img3{
+    width: 270px;
+    height: 140px;
+  }
+  
+  .readmore{
+    width: 120px;
+    height: 100px;
+    margin-top: -200px;
+    margin-left: 805px;
+  }
+
+  .MM{
+    
+    width: 100%;
+    height: 500px;
+    margin-top: 70px;
+  }
+
+  .mainfocus{
+    
+    width: 1500px;
+    height: 70px;
+    margin-left: 200px;
+    margin-top: 200px;
+
+
+  }
+
+  .Lorem1{
+    
+    width: 500px;
+    height: 200px;
+    margin-left: 300px;
+    margin-top:  50px;
+  }
+
+  .one{
+    
+    width: 90px;
+    height: 200px;
+    margin-left: -115px;
+    margin-top: -230px;
+  }
+
+  .Lorem2{
+    
+    width: 500px;
+    height: 200px;
+    margin-left: 900px;
+    margin-top: -190px;
+  }
+
+  .two{
+    
+    width: 90px;
+    height: 200px;
+    margin-left: -160px;
+    margin-top: -235px;
+
+  }
+
+  .text{
+    
+    font-weight: 300;
+    color: #bdbdbd;
+    font-size: 50px;
+    letter-spacing: 0%;
+    line-height: 64px;
+  }
+
+  .our{
+    width: 100%;
+    height: 900px;
+    margin-top: -130px;
+  }
+
+  .ourprojects{
+    width: 100%;
+    height: 70px;
+    margin-left: 60px;
+  }
+
+  .pic4{
+    width:600px ;
+    height:300px ;
+    margin-top:50px ;
+    margin-left:50px ;
+  }
+
+  .pic5{
+    width: 600px; ;
+    height:300px ;
+    margin-top:-300px ;
+    margin-left:700px ;
+  }
+
+  .pic6{
+    width:300px ;
+    height:300px ;
+    margin-top:50px ;
+    margin-left:50px ;
+  }
+
+  .pic7{
+    width:500px ;
+    height:300px ;
+    margin-top:-300px ;
+    margin-left:400px ;
+  }
+
+  .pic8{
+    width:400px ;
+    height:300px ;
+    margin-top:-300px ;
+    margin-left:950px ;
+  }
+
+  .pic4text{
+    margin-top:-200px ;
+    margin-left:50px ;
+  }
+
+  .buttonsample{
+    width: 129px;
+    height: 100px;
+    margin-top:5px ;
+    margin-left:30px ;
+  }
+
+  .buttonsamplee{
+    width: 800px;
+    height: 500px;
+    margin-top: -1px;
+    margin-left: 1000px;
+
+  }
+
+  .contact{
+  
+    width: 100%;
+    height: 700px;
+  }
+
+  .contactus{
+    
+    width:100% ;
+    height: 70px; ;
+    margin-top:50px ;
+    margin-left:90px ;
+  }
+
+
+  .contactimage{
+    
+    width:749px ;
+    height:369px ;
+    margin-top:-310px ;
+    margin-left:550px ;
+  }
+  
+  .ct{
+  
+    width: 400px;
+    height:369px ;
+    margin-left: 100px;
+    margin-top:20px ;
+  }
+
+  .footer{
+    background-color: #2c2c2c;
+    color: white;
+    padding: 40px;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    width: 100%;
+    height: 417px; 
+    margin-top: 250px;
+  }
+
+  .digitalprojects{
+    
+    width: 100px;
+    height: 94px;
+    margin-top: 30px;
+    margin-left: -20px;
+  }
+
+  .Information{
+    
+    width: 200px;
+    height: 300px;
+    margin-top: 50px;
+    margin-left: 50px;
+  }
+
+  .contacts{
+  
+    width: 200px;
+    height: 300px;
+    margin-top: 50px;
+    margin-left: 50px;
+  }
+
+  .socialmedia{
+  
+    width: 230px;
+    height: 300px;
+    margin-top: 50px;
+    margin-left: 50px;
+  }
+
